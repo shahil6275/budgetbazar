@@ -1,0 +1,70 @@
+Name                            Id                                Version      Match           Source
+------------------------------------------------------------------------------------------------------
+Arctype                         Arctype.Arctype                   0.9.71       Tag: postgres   winget
+Benthic Software: GoldSqall 1.x BenthicSoftware.GoldSqall.1       1.5.0.130    Tag: postgres   winget
+Benthic Software: GoldSqall 2.x BenthicSoftware.GoldSqall.2       2.4.0.244    Tag: postgres   winget
+DbVisualizer                    DBVis.DBVisualizer                26.2.1       Tag: postgres   winget
+DBeaver                         DBeaver.DBeaver.Community         26.1.4       Tag: postgres   winget
+DBeaverEE                       DBeaver.DBeaver.Enterprise        26.1.0       Tag: postgres   winget
+DBeaverLite                     DBeaver.DBeaver.Lite              26.1.0       Tag: postgres   winget
+DBeaverTeam                     DBeaver.DBeaver.Team              26.1.0       Tag: postgres   winget
+DBeaverUltimate                 DBeaver.DBeaver.Ultimate          26.1.0       Tag: postgres   winget
+HeidiSQL                        HeidiSQL.HeidiSQL                 12.21.0.7344 Tag: postgres   winget
+DataGrip                        JetBrains.DataGrip                2026.2.3     Tag: postgres   winget
+DataGrip (EAP)                  JetBrains.DataGrip.EAP            262.8377.45  Tag: postgres   winget
+KeeperDB                        KeeperSecurity.KeeperDB           2.3.0        Tag: postgres   winget
+LibreDB Studio                  LibreDB.Studio                    0.9.67       Tag: postgres   winget
+pgAdmin 4                       PostgreSQL.pgAdmin                9.17         Tag: postgres   winget
+Postgres Pro Standard 13        PostgresPro.Standard.13           13.23        Tag: postgres   winget
+Postgres Pro Standard 14        PostgresPro.Standard.14           14.20        Tag: postgres   winget
+Postgres Pro Standard 15        PostgresPro.Standard.15           15.15        Tag: postgres   winget
+Postgres Pro Standard 17        PostgresPro.Standard.17           17.7         Tag: postgres   winget
+Goose                           Pressly.Goose                     3.27.3       Tag: postgres   winget
+Dora                            RemcoStoeten.Dora                 0.39.0       Tag: postgres   winget
+Keon CLI                        Seiraiyu.Keon                     0.1.50       Tag: postgres   winget
+Dbmate                          amacneil.dbmate                   2.35.0       Tag: postgres   winget
+Beekeeper Studio                beekeeper-studio.beekeeper-studio 5.9.3        Tag: postgres   winget
+sluice                          sluicesync.sluice                 0.100.0      Tag: postgres   winget
+JustQuery                       votinvv.JustQuery                 0.6.1        Tag: postgres   winget
+PostgreSQL中文手册              9NBLGGH4NSM4                      Unknown                      msstore
+PostgreSQL 10                   PostgreSQL.PostgreSQL.10          10                           winget
+PostgreSQL 11                   PostgreSQL.PostgreSQL.11          11                           winget
+PostgreSQL 12                   PostgreSQL.PostgreSQL.12          12.22-1                      winget
+PostgreSQL 13                   PostgreSQL.PostgreSQL.13          13.23-1                      winget
+PostgreSQL 14                   PostgreSQL.PostgreSQL.14          14.23-2                      winget
+PostgreSQL 15                   PostgreSQL.PostgreSQL.15          15.18-2                      winget
+PostgreSQL 16                   PostgreSQL.PostgreSQL.16          16.14-2                      winget
+PostgreSQL 17                   PostgreSQL.PostgreSQL.17          17.10-2                      winget
+PostgreSQL 18                   PostgreSQL.PostgreSQL.18          18.4-2                       winget
+PostgreSQL 9                    PostgreSQL.PostgreSQL.9           9                            winget
+psqlodbc                        PostgreSQL.psqlODBC               18.00.0002                   winget
+psqlodbc (mimalloc version)     PostgreSQL.psqlODBC.mimalloc      18.00.0002                   winget
+Navicat for PostgreSQL          PremiumSoft.NavicatPostgreSQL     17.3.11                      winget
+Kangaroo PostgreSQL             Taozuhong.KangarooPostgreSQL      9.7.1.801                    winget
+SQLPro for Postgres             9NSF7BT23G7P                      Unknown                      msstore
+Navicat 17 for PostgreSQL       XP8LXFF548GH2V                    Unknown                      msstore
+Hangar                          AnssolLabs.Hangar                 1.0.0        Tag: postgresql winget
+tabularis                       Debba.Tabularis                   0.18.0       Tag: postgresql winget
+Luna Modeler                    Ideamerit.LunaModeler             14.0.0       Tag: postgresql winget
+DbGate                          JanProchazka.dbgate               7.2.3        Tag: postgresql winget
+Laragon                         LeNgocKhoa.Laragon                8.6.1        Tag: postgresql winget
+Navicat Premium                 PremiumSoft.NavicatPremium        17.3.11      Tag: postgresql winget
+Devaron                         Revoltz.Devaron                   0.0.1        Tag: postgresql winget
+TablePlus                       TablePlus.TablePlus               26.8.0       Tag: postgresql winget
+TeamIDE                         TeamIDE.TeamIDE                   2.6.38       Tag: postgresql winget
+SQL Schema Compare              TiCodeX.SQLSchemaCompare          2026.7.1     Tag: postgresql winget
+DBX                             t8y2.DBX                          0.5.79       Tag: postgresql winget
+Table View                      vantoan1511.TableView             0.6.5        Tag: postgresql winget
+pgtail                          willibrandon.pgtail               0.6.1        Tag: postgresql winget
+Algernon                        xyproto.algernon                  1.17.11      Tag: postgresql winget
+Navicat Monitor                 PremiumSoft.NavicatMonitor        3.1.4        Tag: PostgreSQL winget
+Navicat On-Prem Server          PremiumSoft.NavicatOnPremServer   3.0.1        Tag: PostgreSQL winget
+Sante PACS Server PG            Santesoft.SantePacsServerPG       4.2.5        Tag: PostgreSQL winget
+Kangaroo MariaDB                Taozuhong.KangarooMariaDB         9.7.1.801    Tag: PostgreSQL winget
+Kangaroo MongoDB                Taozuhong.KangarooMongoDB         9.7.1.801    Tag: PostgreSQL winget
+Kangaroo Multiple               Taozuhong.KangarooMultiple        9.7.1.801    Tag: PostgreSQL winget
+Kangaroo MySQL                  Taozuhong.KangarooMySQL           9.7.1.801    Tag: PostgreSQL winget
+Kangaroo Oracle                 Taozuhong.KangarooOracle          9.7.1.801    Tag: PostgreSQL winget
+Kangaroo Redis                  Taozuhong.KangarooRedis           9.7.1.801    Tag: PostgreSQL winget
+Kangaroo SQLServer              Taozuhong.KangarooSQLServer       9.7.1.801    Tag: PostgreSQL winget
+Kangaroo SQLite                 Taozuhong.KangarooSQLite          9.7.1.801    Tag: PostgreSQL winget

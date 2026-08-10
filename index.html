@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Budgetbazar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">  
+    tailwind.config = {  
+      darkMode: "class",  
+      theme: {  
+        extend: {  
+          colors: {  
+            "outline": "#a48b84",  
+            "on-secondary-fixed": "#002109",  
+            "surface-dim": "#131313",  
+            "on-tertiary-fixed": "#3d0026",  
+            "secondary-fixed-dim": "#84d991",  
+            "on-primary": "#5d1800",  
+            "secondary": "#84d991",  
+            "on-primary-fixed-variant": "#7e2b0d",  
+            "on-surface": "#e5e2e1",  
+            "inverse-surface": "#e5e2e1",  
+            "primary": "#ffb59d",  
+            "surface-container-high": "#2a2a2a",  
+            "on-secondary": "#003915",  
+            "surface-container": "#201f1f",  
+            "on-secondary-fixed-variant": "#005322",  
+            "inverse-on-surface": "#313030",  
+            "error": "#ffb4ab",  
+            "background": "#131313",  
+            "tertiary-fixed": "#ffd8e7",  
+            "surface-container-low": "#1c1b1b",  
+            "on-error-container": "#ffdad6",  
+            "on-tertiary": "#5d0e3e",  
+            "on-primary-fixed": "#390b00",  
+            "primary-fixed": "#ffdbd0",  
+            "on-tertiary-fixed-variant": "#7a2755",  
+            "on-error": "#690005",  
+            "on-tertiary-container": "#681847",  
+            "surface-variant": "#353534",  
+            "tertiary-fixed-dim": "#ffafd3",  
+            "surface-bright": "#393939",  
+            "tertiary": "#ffafd3",  
+            "tertiary-container": "#e882b4",  
+            "secondary-container": "#01652b",  
+            "primary-fixed-dim": "#ffb59d",  
+            "surface-container-lowest": "#0e0e0e",  
+            "secondary-fixed": "#9ff6ab",  
+            "surface-tint": "#ffb59d",  
+            "surface-container-highest": "#353534",  
+            "surface": "#131313",  
+            "on-secondary-container": "#8be098",  
+            "primary-container": "#f4845f",  
+            "inverse-primary": "#9d4223",  
+            "on-primary-container": "#6c1e02",  
+            "outline-variant": "#56423c",  
+            "on-background": "#e5e2e1",  
+            "error-container": "#93000a",  
+            "on-surface-variant": "#dcc1b8"  
+          },  
+          borderRadius: {  
+            "DEFAULT": "0.125rem",  
+            "lg": "0.25rem",  
+            "xl": "0.5rem",  
+            "full": "0.75rem"  
+          },  
+          spacing: {  
+            "gutter": "24px",  
+            "base": "8px",  
+            "margin-desktop": "64px",  
+            "section-gap": "120px",  
+            "container-max": "1440px",  
+            "margin-mobile": "20px"  
+          },  
+          fontFamily: {  
+            "body-lg": ["Inter"],  
+            "label-sm": ["Inter"],  
+            "display-xl": ["Anton"],  
+            "display-lg-mobile": ["Anton"],  
+            "display-lg": ["Anton"],  
+            "label-bold": ["Inter"],  
+            "headline-md": ["Anton"],  
+            "body-md": ["Inter"]  
+          },  
+          fontSize: {  
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],  
+            "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}],  
+            "display-xl": ["120px", {"lineHeight": "110px", "letterSpacing": "-0.02em", "fontWeight": "400"}],  
+            "display-lg-mobile": ["48px", {"lineHeight": "48px", "letterSpacing": "0em", "fontWeight": "400"}],  
+            "display-lg": ["80px", {"lineHeight": "80px", "letterSpacing": "-0.01em", "fontWeight": "400"}],  
+            "label-bold": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],  
+            "headline-md": ["40px", {"lineHeight": "44px", "letterSpacing": "0.02em", "fontWeight": "400"}],  
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]  
+          }  
+        }  
+      }  
+    }  
+  </script>
+<style>  
+    body {  
+      margin: 0;  
+      padding: 0;  
+      overflow: hidden;  
+      background-color: #000;  
+      font-family: 'Inter', sans-serif;  
+    }  .grain-overlay {  
+  position: absolute;  
+  inset: 0;  
+  z-index: 50;  
+  pointer-events: none;  
+  opacity: 0.4;  
+  background-size: 200px;  
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3%3Cfilter id='noiseFilter'%3%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3%3C/filter%3%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3%3C/svg%3E");  
+}  
+.carousel-container {  
+  transition: background-color 650ms cubic-bezier(0.4, 0, 0.2, 1);  
+}  
+.figurine-img {  
+  transition: all 650ms cubic-bezier(0.4, 0, 0.2, 1);  
+  position: absolute;  
+  left: 50%;  
+  transform: translateX(-50%);  
+  pointer-events: none;  
+}  
+.giant-text {  
+  position: absolute;  
+  top: 18%;  
+  left: 0;  
+  z-index: 2;  
+  font-size: clamp(90px, 28vw, 380px);  
+  line-height: 0.8;  
+  color: white;  
+  white-space: nowrap;  
+  pointer-events: none;  
+  user-select: none;  
+  display: flex;
+  gap: 0.5em;
+  animation: scrollText 12s linear infinite;
+  transition: transform 800ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  will-change: transform;
+}
+
+@keyframes scrollText {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.nav-btn {  
+  width: 48px;  
+  height: 48px;  
+  border: 1px solid rgba(255, 255, 255, 0.3);  
+  border-radius: 50%;  
+  display: flex;  
+  align-items: center;  
+  justify-content: center;  
+  transition: all 0.3s ease;  
+  background: transparent;  
+  color: white;  
+}  
+.nav-btn:hover {  
+  background: white;  
+  color: black;  
+  transform: scale(1.1);  
+}  
+.nav-btn:active {  
+  transform: scale(0.95);  
+}  
+.panel-bg {  
+  position: absolute;  
+  width: 40vw;  
+  height: 70vh;  
+  bottom: 0;  
+  left: 50%;  
+  transform: translateX(-50%);  
+  z-index: 1;  
+  transition: background-color 650ms cubic-bezier(0.4, 0, 0.2, 1);  
+}  
+/* States */  
+.role-center { height: 92%; bottom: 0; z-index: 20; transform: translateX(-50%) scale(1.68); filter: blur(0); opacity: 1; }  
+.role-left   { height: 28%; bottom: 12%; z-index: 10; transform: translateX(-180%) scale(1); filter: blur(2px); opacity: 0.6; }  
+.role-right  { height: 28%; bottom: 12%; z-index: 10; transform: translateX(80%) scale(1); filter: blur(2px); opacity: 0.6; }  
+.role-back   { height: 22%; bottom: 12%; z-index: 5; transform: translateX(-50%) scale(1); filter: blur(4px); opacity: 0.3; }  
+.material-symbols-outlined {  
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;  
+}
+  </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- Grain Overlay -->
+<div class="grain-overlay"></div>
+<!-- Main Viewport Hero -->
+<main class="relative w-full h-screen overflow-hidden carousel-container" id="app" style="background-color: #F4845F;">
+<!-- Top Nav Bar (Partial Re-implementation of Shared TopNavBar for specific Hero look) -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-base bg-gradient-to-b from-black/50 to-transparent">
+<div class="font-display-lg text-[24px] md:text-[32px] text-primary uppercase tracking-tighter cursor-pointer">Budgetbazar</div>
+<div class="hidden md:flex gap-gutter font-label-bold text-label-bold text-on-surface uppercase tracking-widest">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<a class="hover:text-primary transition-colors" href="#">Categories</a>
+<a class="hover:text-primary transition-colors" href="#">Deals</a>
+<a class="hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform">shopping_bag</span>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-label-bold uppercase tracking-tight rounded-sm hover:scale-105 active:scale-95 transition-all">Shop Now</button>
+</div>
+</nav>
+<!-- Background Decoration -->
+<div class="panel-bg" id="panel-bg" style="background-color: #F79B7F;"></div>
+<div class="giant-text font-display-xl opacity-20 md:opacity-40 select-none" id="bg-text-scroller">
+<span>BUDGETBAZAR</span>
+<span>BUDGETBAZAR</span>
+<span>BUDGETBAZAR</span>
+<span>BUDGETBAZAR</span>
+</div>
+<!-- Figurine Showcase -->
+<div class="absolute inset-0 z-10" id="carousel-viewport">
+<!-- Images are dynamically injected and managed via JS for the roles -->
+</div>
+<!-- UI Elements -->
+<div class="absolute bottom-12 left-margin-mobile md:left-margin-desktop z-40 flex flex-col gap-6">
+<div class="flex flex-col gap-1" id="figurine-info">
+<span class="font-label-bold text-label-bold text-white/60 uppercase tracking-[0.2em]" id="f-series">Premium Shopping</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-white uppercase leading-none" id="f-name">Budgetbazar</h2>
+</div>
+<div class="flex gap-4">
+<button class="nav-btn" onclick="changeActive(-1)">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="nav-btn" onclick="changeActive(1)">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="absolute bottom-12 right-margin-mobile md:right-margin-desktop z-40 hidden md:block">
+<a class="group flex items-center gap-4" href="#">
+<span class="font-display-xl text-[60px] md:text-[100px] text-white leading-none hover:text-secondary transition-colors duration-500">START SHOPPING</span>
+<div class="w-20 h-20 rounded-full border-2 border-white flex items-center justify-center group-hover:bg-white group-hover:text-black transition-all duration-500">
+<span class="material-symbols-outlined !text-4xl">north_east</span>
+</div>
+</a>
+</div>
+</main>
+<script>  
+    const IMAGES = [  
+      {   
+        name: 'Budgetbazar',   
+        series: 'Premium Shopping',  
+        src: 'https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/1.02464a56.png',   
+        bg: '#F4845F',   
+        panel: '#F79B7F'   
+      },  
+      {   
+        name: 'Budgetbazar',   
+        series: 'Best Deals',  
+        src: 'https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/2.b977faab.png',   
+        bg: '#6BBF7A',   
+        panel: '#85CC92'   
+      },  
+      {   
+        name: 'Budgetbazar',   
+        series: 'Top Brands',  
+        src: 'https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/3.4df853b4.png',   
+        bg: '#E882B4',   
+        panel: '#ED9DC4'   
+      },  
+      {   
+        name: 'Budgetbazar',   
+        series: 'New Arrivals',  
+        src: 'https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/4.4457fbce.png',   
+        bg: '#6EB5FF',   
+        panel: '#8DC4FF'   
+      },  
+    ];  let activeIndex = 0;  
+let isAnimating = false;  
+const duration = 650;  
+const viewport = document.getElementById('carousel-viewport');  
+const mainBg = document.getElementById('app');  
+const panelBg = document.getElementById('panel-bg');  
+const fName = document.getElementById('f-name');  
+const fSeries = document.getElementById('f-series');
+const bgScroller = document.getElementById('bg-text-scroller');
+
+// Initial render  
+function init() {  
+  IMAGES.forEach((img, idx) => {  
+    const imgEl = document.createElement('img');  
+    imgEl.src = img.src;  
+    imgEl.id = `figurine-${idx}`;  
+    imgEl.className = 'figurine-img';  
+    imgEl.setAttribute('data-alt', 'Discover exciting collections, premium products, exclusive deals, and unbeatable prices. Shop with confidence, enjoy secure checkout, and explore everything you need in one place.');  
+    viewport.appendChild(imgEl);  
+  });  
+  updateCarousel();  
+}  
+function updateCarousel() {  
+  const prev = (activeIndex + 3) % 4;  
+  const next = (activeIndex + 1) % 4;  
+  const back = (activeIndex + 2) % 4;  
+  IMAGES.forEach((_, idx) => {  
+    const el = document.getElementById(`figurine-${idx}`);  
+    el.className = 'figurine-img'; // Reset  
+      
+    if (idx === activeIndex) el.classList.add('role-center');  
+    else if (idx === prev) el.classList.add('role-left');  
+    else if (idx === next) el.classList.add('role-right');  
+    else el.classList.add('role-back');  
+  });  
+  // Update Colors & Text  
+  const current = IMAGES[activeIndex];  
+  mainBg.style.backgroundColor = current.bg;  
+  panelBg.style.backgroundColor = current.panel;  
+    
+  // Fade text out then in  
+  fName.style.opacity = 0;  
+  fSeries.style.opacity = 0;  
+  setTimeout(() => {  
+    fName.innerText = current.name;  
+    fSeries.innerText = current.series;  
+    fName.style.opacity = 1;  
+    fSeries.style.opacity = 1;  
+  }, 300);
+
+  // Background Text reaction
+  const scale = 1 + (Math.random() * 0.1); // subtle scale change
+  const shift = (activeIndex - 1) * 20; // slight position shift
+  bgScroller.style.transform = `scale(${scale}) translateY(${shift}px)`;
+  setTimeout(() => {
+    bgScroller.style.transform = `scale(1) translateY(0px)`;
+  }, 400);
+}  
+function changeActive(step) {  
+  if (isAnimating) return;  
+  isAnimating = true;  
+    
+  activeIndex = (activeIndex + step + 4) % 4;  
+  updateCarousel();  
+  setTimeout(() => {  
+    isAnimating = false;  
+  }, duration);  
+}  
+// Initialize  
+init();  
+// Auto-rotation every 8 seconds  
+let autoRotate = setInterval(() => changeActive(1), 8000);  
+// Reset timer on manual click  
+document.querySelectorAll('.nav-btn').forEach(btn => {  
+  btn.addEventListener('click', () => {  
+    clearInterval(autoRotate);  
+    autoRotate = setInterval(() => changeActive(1), 10000);  
+  });  
+});  
+// Keyboard support  
+window.addEventListener('keydown', (e) => {  
+  if (e.key === 'ArrowLeft') changeActive(-1);  
+  if (e.key === 'ArrowRight') changeActive(1);  
+});
+  </script>
+</body></html>
